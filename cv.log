@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2026/dev/Arch Linux) (preloaded format=pdflatex 2025.8.24)  31 OCT 2025 16:05
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2026/dev/Arch Linux) (preloaded format=pdflatex 2025.8.24)  3 NOV 2025 14:21
 entering extended mode
  %&-line parsing enabled.
 **cv.tex
@@ -1742,12 +1742,19 @@ Package biblatex Warning: Type 'book' not found on input line 204.
 LaTeX Warning: Empty bibliography on input line 204.
 
 LaTeX Font Info:    Font shape `T1/lato-TLF/b/n' will be
-(Font)              scaled to size 9.0pt on input line 237.
+(Font)              scaled to size 9.0pt on input line 236.
+
+Overfull \hbox (33.47282pt too wide) in paragraph at lines 262--262
+[][][]  
+ []
+
+LaTeX Font Info:    Font shape `T1/lato-TLF/m/it' will be
+(Font)              scaled to size 10.0pt on input line 264.
 LaTeX Font Info:    Font shape `T1/lato-TLF/m/sl' in size <10> not available
 (Font)              Font shape `T1/lato-TLF/m/it' tried instead on input line 2
-62.
+67.
 LaTeX Font Info:    Font shape `T1/lato-TLF/m/it' will be
-(Font)              scaled to size 10.0pt on input line 262.
+(Font)              scaled to size 10.0pt on input line 267.
 [1
 
 {/usr/share/texmf-dist/fonts/enc/dvips/roboto/rbto_j2bk2t.enc}{/usr/share/texmf
@@ -1756,42 +1763,37 @@ fontawesome5/fa5free0.enc}{/usr/share/texmf-dist/fonts/enc/dvips/fontawesome5/f
 a5free2.enc}{/usr/share/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free1.enc}{/
 usr/share/texmf-dist/fonts/enc/dvips/fontawesome5/fa5brands0.enc}{/usr/share/te
 xmf-dist/fonts/enc/dvips/lato/a_rt66h3.enc}]
-Overfull \hbox (33.47282pt too wide) in paragraph at lines 263--263
-[][][]  
- []
-
-
 
 [2]
 <figures/vamudes.pdf, id=40, 5019.82727pt x 1985.6699pt>
 File: figures/vamudes.pdf Graphic file (type pdf)
 <use figures/vamudes.pdf>
-Package pdftex.def Info: figures/vamudes.pdf  used on input line 319.
+Package pdftex.def Info: figures/vamudes.pdf  used on input line 318.
 (pdftex.def)             Requested size: 71.13188pt x 28.11732pt.
 <figures/sirius.png, id=41, 1066.384pt x 309.155pt>
 File: figures/sirius.png Graphic file (type png)
 <use figures/sirius.png>
-Package pdftex.def Info: figures/sirius.png  used on input line 335.
+Package pdftex.def Info: figures/sirius.png  used on input line 334.
 (pdftex.def)             Requested size: 71.13188pt x 20.6194pt.
 <figures/jdis.png, id=43, 1003.75pt x 1003.75pt>
 File: figures/jdis.png Graphic file (type png)
 <use figures/jdis.png>
-Package pdftex.def Info: figures/jdis.png  used on input line 352.
+Package pdftex.def Info: figures/jdis.png  used on input line 351.
 (pdftex.def)             Requested size: 35.56593pt x 35.56367pt.
-<figures/reali-plus.png, id=44, 205.9695pt x 240.9pt>
+<figures/c3i.png, id=44, 135.57852pt x 116.49924pt>
+File: figures/c3i.png Graphic file (type png)
+<use figures/c3i.png>
+Package pdftex.def Info: figures/c3i.png  used on input line 367.
+(pdftex.def)             Requested size: 35.56593pt x 30.55928pt.
+<figures/reali-plus.png, id=45, 205.9695pt x 240.9pt>
 File: figures/reali-plus.png Graphic file (type png)
 <use figures/reali-plus.png>
-Package pdftex.def Info: figures/reali-plus.png  used on input line 368.
+Package pdftex.def Info: figures/reali-plus.png  used on input line 381.
 (pdftex.def)             Requested size: 32.72049pt x 38.26909pt.
-<figures/graphbit.png, id=45, 843.15pt x 214.55156pt>
-File: figures/graphbit.png Graphic file (type png)
-<use figures/graphbit.png>
-Package pdftex.def Info: figures/graphbit.png  used on input line 390.
-(pdftex.def)             Requested size: 71.13188pt x 18.0975pt.
 
 
 [3 <./figures/vamudes.pdf> <./figures/sirius.png> <./figures/jdis.png> <./figur
-es/reali-plus.png> <./figures/graphbit.png>] (./cv.aux)
+es/c3i.png> <./figures/reali-plus.png>] (./cv.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
@@ -1812,9 +1814,9 @@ Package logreq Info: Writing requests to 'cv.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 43825 strings out of 473190
- 873496 string characters out of 5722593
- 1631978 words of memory out of 5000000
+ 43826 strings out of 473190
+ 873457 string characters out of 5722593
+ 1632978 words of memory out of 5000000
  66430 multiletter control sequences out of 15000+600000
  804724 words of font info for 71 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
@@ -1828,9 +1830,9 @@ exmf-dist/fonts/type1/typoland/lato/Lato-Regular.pfb></usr/share/texmf-dist/fon
 ts/type1/google/roboto/RobotoSlab-Bold.pfb></usr/share/texmf-dist/fonts/type1/p
 ublic/amsfonts/cm/cmmi7.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/
 cm/cmr10.pfb>
-Output written on cv.pdf (3 pages, 1311628 bytes).
+Output written on cv.pdf (3 pages, 1321583 bytes).
 PDF statistics:
- 117 PDF objects out of 1000 (max. 8388607)
+ 116 PDF objects out of 1000 (max. 8388607)
  4 named destinations out of 1000 (max. 500000)
  70 words of extra memory for PDF output out of 10000 (max. 10000000)
 
