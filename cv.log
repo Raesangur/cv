@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2026/dev/Arch Linux) (preloaded format=pdflatex 2025.8.24)  3 NOV 2025 14:21
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2026/dev/Arch Linux) (preloaded format=pdflatex 2025.8.24)  6 NOV 2025 17:00
 entering extended mode
  %&-line parsing enabled.
 **cv.tex
@@ -1670,31 +1670,21 @@ LaTeX Font Info:    Font shape `T1/RobotoSlab-TLF/m/n' aliased to
 LaTeX Font Info:    Font shape `T1/RobotoSlab-TLF/b/n' aliased to
 (Font)              `T1/RobotoSlab-TLF/bold/n' on input line 116.
 LaTeX Font Info:    Font shape `T1/lato-TLF/b/n' will be
-(Font)              scaled to size 10.0pt on input line 118.
+(Font)              scaled to size 10.0pt on input line 132.
 LaTeX Font Info:    Font shape `T1/lato-TLF/m/n' will be
-(Font)              scaled to size 9.0pt on input line 118.
-
-Overfull \hbox (45.28621pt too wide) in paragraph at lines 118--118
-[][][]  
- []
-
-LaTeX Font Info:    Trying to load font information for TS1+lato-TLF on input l
-ine 120.
-(/usr/share/texmf-dist/tex/latex/lato/TS1lato-TLF.fd
-File: TS1lato-TLF.fd 2019/06/24 Font definitions for TS1/lato-TLF.
-)
-LaTeX Font Info:    Font shape `TS1/lato-TLF/m/n' will be
-(Font)              scaled to size 9.0pt on input line 120.
-
-Overfull \hbox (45.28621pt too wide) in paragraph at lines 124--124
-[][][]  
- []
-
+(Font)              scaled to size 9.0pt on input line 132.
 
 Overfull \hbox (45.28621pt too wide) in paragraph at lines 132--132
 [][][]  
  []
 
+LaTeX Font Info:    Trying to load font information for TS1+lato-TLF on input l
+ine 134.
+(/usr/share/texmf-dist/tex/latex/lato/TS1lato-TLF.fd
+File: TS1lato-TLF.fd 2019/06/24 Font definitions for TS1/lato-TLF.
+)
+LaTeX Font Info:    Font shape `TS1/lato-TLF/m/n' will be
+(Font)              scaled to size 9.0pt on input line 134.
 
 Overfull \hbox (45.28621pt too wide) in paragraph at lines 139--139
 [][][]  
@@ -1727,11 +1717,6 @@ Overfull \hbox (45.28621pt too wide) in paragraph at lines 173--173
 
 
 Overfull \hbox (45.28621pt too wide) in paragraph at lines 180--180
-[][][]  
- []
-
-
-Overfull \hbox (45.28621pt too wide) in paragraph at lines 187--187
 [][][]  
  []
 
@@ -1816,11 +1801,11 @@ Package logreq Info: Writing requests to 'cv.run.xml'.
 Here is how much of TeX's memory you used:
  43826 strings out of 473190
  873457 string characters out of 5722593
- 1632978 words of memory out of 5000000
+ 1628978 words of memory out of 5000000
  66430 multiletter control sequences out of 15000+600000
  804724 words of font info for 71 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 117i,11n,121p,1179b,2919s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 117i,11n,121p,1179b,2916s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf-dist/fonts/type1/public/fontawesome5/FontAwesome5Brands-Reg
 ular.pfb></usr/share/texmf-dist/fonts/type1/public/fontawesome5/FontAwesome5Fre
 e-Regular.pfb></usr/share/texmf-dist/fonts/type1/public/fontawesome5/FontAwesom
@@ -1830,7 +1815,7 @@ exmf-dist/fonts/type1/typoland/lato/Lato-Regular.pfb></usr/share/texmf-dist/fon
 ts/type1/google/roboto/RobotoSlab-Bold.pfb></usr/share/texmf-dist/fonts/type1/p
 ublic/amsfonts/cm/cmmi7.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/
 cm/cmr10.pfb>
-Output written on cv.pdf (3 pages, 1321583 bytes).
+Output written on cv.pdf (3 pages, 1320064 bytes).
 PDF statistics:
  116 PDF objects out of 1000 (max. 8388607)
  4 named destinations out of 1000 (max. 500000)
